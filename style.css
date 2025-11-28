@@ -16,14 +16,14 @@
 
 .container-2{
     border: 1px solid #000000;
-    /* height: 600px; */
+    height: 600%;
     display: grid;
     grid-template-columns: repeat(auto-fit , minmax(250px , 1fr )); 
 
     
 }
 .box-2{
-    border: 3px solid red;
+    border: 3px solid blue;
     padding: 20px;   
     margin: 10px;
 }
